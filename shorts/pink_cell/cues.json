@@ -1,0 +1,102 @@
+[
+  {
+    "f": 0,
+    "file": "sfx/roller.wav",
+    "db": -11
+  },
+  {
+    "f": 30,
+    "file": "sfx/roller.wav",
+    "db": -12
+  },
+  {
+    "f": 64,
+    "file": "sfx/whip.wav",
+    "db": -8
+  },
+  {
+    "f": 100,
+    "file": "sfx/paper.wav",
+    "db": -10
+  },
+  {
+    "f": 115,
+    "file": "sfx/whip.wav",
+    "db": -12
+  },
+  {
+    "f": 165,
+    "file": "sfx/whip.wav",
+    "db": -10
+  },
+  {
+    "f": 188,
+    "file": "sfx/pour.wav",
+    "db": -8
+  },
+  {
+    "f": 212,
+    "file": "sfx/stir.wav",
+    "db": -9
+  },
+  {
+    "f": 244,
+    "file": "sfx/whip.wav",
+    "db": -10
+  },
+  {
+    "f": 292,
+    "file": "sfx/paper.wav",
+    "db": -7
+  },
+  {
+    "f": 337,
+    "file": "sfx/whip.wav",
+    "db": -11
+  },
+  {
+    "f": 365,
+    "file": "sfx/mug.wav",
+    "db": -13
+  },
+  {
+    "f": 433,
+    "file": "sfx/whip.wav",
+    "db": -10
+  },
+  {
+    "f": 475,
+    "file": "sfx/stopwatch.wav",
+    "db": -11
+  },
+  {
+    "f": 506,
+    "file": "sfx/step.wav",
+    "db": -14
+  },
+  {
+    "f": 518,
+    "file": "sfx/step.wav",
+    "db": -14
+  },
+  {
+    "f": 544,
+    "file": "sfx/step.wav",
+    "db": -14
+  },
+  {
+    "f": 556,
+    "file": "sfx/step.wav",
+    "db": -14
+  },
+  {
+    "f": 576,
+    "file": "sfx/whip.wav",
+    "db": -9
+  },
+  {
+    "f": 584,
+    "file": "sfx/stopwatch.wav",
+    "db": -6
+  }
+]

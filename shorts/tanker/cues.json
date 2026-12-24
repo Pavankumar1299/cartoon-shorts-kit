@@ -1,0 +1,249 @@
+[
+  {
+    "f": 0,
+    "file": "sfx/steam_hiss.wav",
+    "db": -11,
+    "max": 0.6
+  },
+  {
+    "f": 5,
+    "file": "sfx/wrench_clank.wav",
+    "db": -7
+  },
+  {
+    "f": 32,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -12,
+    "max": 0.25
+  },
+  {
+    "f": 79,
+    "file": "sfx/torque_creak.wav",
+    "db": -8
+  },
+  {
+    "f": 122,
+    "file": "sfx/boot_step.wav",
+    "db": -16
+  },
+  {
+    "f": 134,
+    "file": "sfx/boot_step.wav",
+    "db": -16
+  },
+  {
+    "f": 152,
+    "file": "sfx/clock_tick.wav",
+    "db": -9
+  },
+  {
+    "f": 162,
+    "file": "sfx/clock_tick.wav",
+    "db": -11
+  },
+  {
+    "f": 194,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -9
+  },
+  {
+    "f": 254,
+    "file": "sfx/steam_hiss.wav",
+    "db": -10,
+    "max": 0.6
+  },
+  {
+    "f": 285,
+    "file": "sfx/torque_creak.wav",
+    "db": -8
+  },
+  {
+    "f": 326,
+    "file": "sfx/boot_step.wav",
+    "db": -15
+  },
+  {
+    "f": 377,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -12,
+    "max": 0.24
+  },
+  {
+    "f": 419,
+    "file": "sfx/switch_snap.wav",
+    "db": -9
+  },
+  {
+    "f": 481,
+    "file": "sfx/boot_step.wav",
+    "db": -15
+  },
+  {
+    "f": 498,
+    "file": "sfx/ladder_kick.wav",
+    "db": -6
+  },
+  {
+    "f": 560,
+    "file": "sfx/door_slam.wav",
+    "db": -7
+  },
+  {
+    "f": 584,
+    "file": "sfx/boot_step.wav",
+    "db": -16
+  },
+  {
+    "f": 614,
+    "file": "sfx/wrench_clank.wav",
+    "db": -8
+  },
+  {
+    "f": 641,
+    "file": "sfx/switch_snap.wav",
+    "db": -9
+  },
+  {
+    "f": 659,
+    "file": "sfx/switch_snap.wav",
+    "db": -8
+  },
+  {
+    "f": 684,
+    "file": "sfx/rain_wash.wav",
+    "db": -14
+  },
+  {
+    "f": 754,
+    "file": "sfx/clock_tick.wav",
+    "db": -7
+  },
+  {
+    "f": 766,
+    "file": "sfx/clock_tick.wav",
+    "db": -7
+  },
+  {
+    "f": 778,
+    "file": "sfx/clock_tick.wav",
+    "db": -7
+  },
+  {
+    "f": 793,
+    "file": "sfx/rain_wash.wav",
+    "db": -16
+  },
+  {
+    "f": 860,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -13
+  },
+  {
+    "f": 924,
+    "file": "sfx/rain_wash.wav",
+    "db": -15
+  },
+  {
+    "f": 972,
+    "file": "sfx/door_slam.wav",
+    "db": -9,
+    "max": 0.25
+  },
+  {
+    "f": 1028,
+    "file": "sfx/steam_hiss.wav",
+    "db": -10,
+    "max": 0.65
+  },
+  {
+    "f": 1086,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -11
+  },
+  {
+    "f": 1112,
+    "file": "sfx/drop_plink.wav",
+    "db": -10,
+    "rate": 0.9
+  },
+  {
+    "f": 1138,
+    "file": "sfx/drop_plink.wav",
+    "db": -9,
+    "rate": 1.1
+  },
+  {
+    "f": 1148,
+    "file": "sfx/drop_plink.wav",
+    "db": -10,
+    "rate": 1.25
+  },
+  {
+    "f": 1187,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -12,
+    "max": 0.25
+  },
+  {
+    "f": 1208,
+    "file": "sfx/balloon_pop.wav",
+    "db": -6
+  },
+  {
+    "f": 1241,
+    "file": "sfx/drop_plink.wav",
+    "db": -7
+  },
+  {
+    "f": 1304,
+    "file": "sfx/vacuum_strain.wav",
+    "db": -10
+  },
+  {
+    "f": 1358,
+    "file": "sfx/vacuum_strain.wav",
+    "db": -8
+  },
+  {
+    "f": 1423,
+    "file": "sfx/torque_creak.wav",
+    "db": -8
+  },
+  {
+    "f": 1474,
+    "file": "sfx/switch_snap.wav",
+    "db": -6
+  },
+  {
+    "f": 1514,
+    "file": "sfx/flood_buzz.wav",
+    "db": -8
+  },
+  {
+    "f": 1563,
+    "file": "sfx/implosion_boom.wav",
+    "db": -5
+  },
+  {
+    "f": 1616,
+    "file": "sfx/steam_hiss.wav",
+    "db": -13,
+    "max": 0.5
+  },
+  {
+    "f": 1676,
+    "file": "sfx/mug_shatter.wav",
+    "db": -6
+  },
+  {
+    "f": 1750,
+    "file": "sfx/xray_whoosh.wav",
+    "db": -12,
+    "max": 0.25
+  },
+  {
+    "f": 1769,
+    "file": "sfx/wrench_clank.wav",
+    "db": -8
+  }
+]

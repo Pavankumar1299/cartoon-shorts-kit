@@ -1,0 +1,102 @@
+[
+  {
+    "f": 0,
+    "file": "sfx/bike_whiz.wav",
+    "db": -7
+  },
+  {
+    "f": 55,
+    "file": "sfx/mud_stamp.wav",
+    "db": -8
+  },
+  {
+    "f": 121,
+    "file": "sfx/whoosh.wav",
+    "db": -10
+  },
+  {
+    "f": 213,
+    "file": "sfx/whoosh.wav",
+    "db": -10
+  },
+  {
+    "f": 238,
+    "file": "sfx/brass_click.wav",
+    "db": -11
+  },
+  {
+    "f": 327,
+    "file": "sfx/whoosh.wav",
+    "db": -11
+  },
+  {
+    "f": 435,
+    "file": "sfx/mud_stamp.wav",
+    "db": -11
+  },
+  {
+    "f": 505,
+    "file": "sfx/brass_click.wav",
+    "db": -8
+  },
+  {
+    "f": 539,
+    "file": "sfx/whoosh.wav",
+    "db": -9
+  },
+  {
+    "f": 605,
+    "file": "sfx/brass_click.wav",
+    "db": -12
+  },
+  {
+    "f": 660,
+    "file": "sfx/brass_click.wav",
+    "db": -9
+  },
+  {
+    "f": 708,
+    "file": "sfx/mud_stamp.wav",
+    "db": -7
+  },
+  {
+    "f": 757,
+    "file": "sfx/ruler_tap.wav",
+    "db": -7
+  },
+  {
+    "f": 842,
+    "file": "sfx/whoosh.wav",
+    "db": -10
+  },
+  {
+    "f": 951,
+    "file": "sfx/miss_thud.wav",
+    "db": -7
+  },
+  {
+    "f": 1004,
+    "file": "sfx/ruler_tap.wav",
+    "db": -7
+  },
+  {
+    "f": 1030,
+    "file": "sfx/eureka_chime.wav",
+    "db": -6
+  },
+  {
+    "f": 1066,
+    "file": "sfx/whoosh.wav",
+    "db": -9
+  },
+  {
+    "f": 1110,
+    "file": "sfx/cuff_snap.wav",
+    "db": -7
+  },
+  {
+    "f": 1169,
+    "file": "sfx/whoosh.wav",
+    "db": -10
+  }
+]
